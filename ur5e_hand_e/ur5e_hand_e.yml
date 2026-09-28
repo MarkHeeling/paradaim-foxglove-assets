@@ -135,12 +135,12 @@ robot_cfg:
       - wrist_1_joint
       - wrist_2_joint
       - wrist_3_joint
-      # thuishouding v3 uit ur5e_hand_e.xrdf (28-09-2026, linksachter geparkeerd)
+      # thuishouding v3 uit ur5e_hand_e.xrdf (28-09-2026, boven de parkeerplek)
       default_joint_position:
       - 1.57079633
-      - -1.22173048
+      - -1.57079633
       - 2.18166156
-      - -0.95993109
+      - -2.18166156
       - -1.57079633
       - 0.0
       max_acceleration: 10.0
