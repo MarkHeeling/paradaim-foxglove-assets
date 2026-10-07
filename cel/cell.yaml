@@ -1,35 +1,35 @@
-# GEGENEREERD door scripts/cel_import.py uit frame_construction_80x120_v21.STEP en bron.yaml;
-# niet met de hand bewerken. Frame: celframe, m, dozen als (min, max) per as.
-cel_id: v21
-bron:
+# De vaste robotcel v21 (planner.cell). Oorspronkelijk gegenereerd uit
+# frame_construction_80x120_v21.STEP; de celimport is bij het inkrimpen
+# weggehaald (tag voor-inkrimpen), dus dit bestand wordt nu met de hand
+# beheerd. Frame: celframe, m, dozen als (min, max) per as.
+cell_id: v21
+source:
   type: cad
   step: frame_construction_80x120_v21.STEP
   sha256: aa3fef4e5cec251c82db8391b7fa696c6fe189065bf6b595d748392cabc68359
-  generator: scripts/cel_import.py
-  bron_yaml: bron.yaml
-basis:
+base:
   xyz:
   - 0.0
   - 0.46328
   - 0.77
   yaw: 1.5707963267948966
-werkblad:
+worktop:
   top_z: 0.75
-  dikte: 0.02
+  thickness: 0.02
   x:
   - -0.6
   - 0.6
   y:
   - -0.4
   - 0.4
-plaatsingszone:
+placement_zone:
   x:
   - -0.54
   - 0.54
   y:
   - -0.36
   - 0.36
-obstakels:
+obstacles:
   cell_side_xmin:
     x:
     - -0.61
@@ -40,7 +40,7 @@ obstakels:
     z:
     - 0.73
     - 2.05
-    bron: virtueel
+    source: virtual
   cell_side_xmax:
     x:
     - 0.555
@@ -51,7 +51,7 @@ obstakels:
     z:
     - 0.73
     - 2.05
-    bron: virtueel
+    source: virtual
   cell_front:
     x:
     - -0.61
@@ -62,7 +62,7 @@ obstakels:
     z:
     - 0.73
     - 2.05
-    bron: virtueel
+    source: virtual
   cell_back_curtain:
     x:
     - -0.61
@@ -73,8 +73,8 @@ obstakels:
     z:
     - 0.73
     - 2.05
-    bron: virtueel
-  parkeerplek:
+    source: virtual
+  parking:
     x:
     - -0.54
     - 0.2
@@ -84,9 +84,9 @@ obstakels:
     z:
     - 0.75
     - 1.52938
-    bron: virtueel
-    plaatsing_keepout: true
-    in_wereld: false
+    source: virtual
+    placement_keepout: true
+    in_world: false
   cad_frame_01:
     x:
     - -0.560319
@@ -97,9 +97,9 @@ obstakels:
     z:
     - 1.930019
     - 1.970019
-    bron: cad
+    source: cad
     pointcloud: false
-    plaatsing_keepout: false
+    placement_keepout: false
   cad_frame_02:
     x:
     - -0.029375
@@ -110,9 +110,9 @@ obstakels:
     z:
     - 1.978005
     - 1.982755
-    bron: cad
+    source: cad
     pointcloud: false
-    plaatsing_keepout: false
+    placement_keepout: false
   cad_frame_03:
     x:
     - 0.370625
@@ -123,9 +123,9 @@ obstakels:
     z:
     - 1.975528
     - 1.990924
-    bron: cad
+    source: cad
     pointcloud: false
-    plaatsing_keepout: false
+    placement_keepout: false
   cad_frame_04:
     x:
     - -0.429375
@@ -136,9 +136,9 @@ obstakels:
     z:
     - 1.975528
     - 1.985231
-    bron: cad
+    source: cad
     pointcloud: false
-    plaatsing_keepout: false
+    placement_keepout: false
   cad_frame_05:
     x:
     - -0.029375
@@ -149,9 +149,9 @@ obstakels:
     z:
     - 1.975528
     - 1.990924
-    bron: cad
+    source: cad
     pointcloud: false
-    plaatsing_keepout: false
+    placement_keepout: false
   cad_frame_06:
     x:
     - 0.370625
@@ -162,9 +162,9 @@ obstakels:
     z:
     - 1.975528
     - 1.985231
-    bron: cad
+    source: cad
     pointcloud: false
-    plaatsing_keepout: false
+    placement_keepout: false
   cad_frame_07:
     x:
     - 0.370625
@@ -175,9 +175,9 @@ obstakels:
     z:
     - 1.978005
     - 1.982755
-    bron: cad
+    source: cad
     pointcloud: false
-    plaatsing_keepout: false
+    placement_keepout: false
   cad_frame_08:
     x:
     - -0.029375
@@ -188,9 +188,9 @@ obstakels:
     z:
     - 1.975528
     - 1.985231
-    bron: cad
+    source: cad
     pointcloud: false
-    plaatsing_keepout: false
+    placement_keepout: false
   cad_frame_09:
     x:
     - -0.429375
@@ -201,9 +201,9 @@ obstakels:
     z:
     - 1.975528
     - 1.990924
-    bron: cad
+    source: cad
     pointcloud: false
-    plaatsing_keepout: false
+    placement_keepout: false
   cad_frame_10:
     x:
     - -0.429375
@@ -214,9 +214,9 @@ obstakels:
     z:
     - 1.978005
     - 1.982755
-    bron: cad
+    source: cad
     pointcloud: false
-    plaatsing_keepout: false
+    placement_keepout: false
   cad_frame_11:
     x:
     - -0.605
@@ -227,9 +227,9 @@ obstakels:
     z:
     - 1.973938
     - 2.357403
-    bron: cad
+    source: cad
     pointcloud: false
-    plaatsing_keepout: false
+    placement_keepout: false
   cad_frame_12:
     x:
     - 0.467163
@@ -240,9 +240,9 @@ obstakels:
     z:
     - 1.647677
     - 1.743677
-    bron: cad
+    source: cad
     pointcloud: false
-    plaatsing_keepout: false
+    placement_keepout: false
   cad_frame_13:
     x:
     - 0.467163
@@ -253,9 +253,9 @@ obstakels:
     z:
     - 1.647677
     - 1.743677
-    bron: cad
+    source: cad
     pointcloud: false
-    plaatsing_keepout: false
+    placement_keepout: false
   cad_frame_14:
     x:
     - -0.563163
@@ -266,9 +266,9 @@ obstakels:
     z:
     - 1.647677
     - 1.743677
-    bron: cad
+    source: cad
     pointcloud: false
-    plaatsing_keepout: false
+    placement_keepout: false
   cad_frame_15:
     x:
     - -0.563163
@@ -279,9 +279,9 @@ obstakels:
     z:
     - 1.647677
     - 1.743677
-    bron: cad
+    source: cad
     pointcloud: false
-    plaatsing_keepout: false
+    placement_keepout: false
   cad_frame_16:
     x:
     - 0.467163
@@ -292,9 +292,9 @@ obstakels:
     z:
     - 1.610678
     - 1.649678
-    bron: cad
+    source: cad
     pointcloud: false
-    plaatsing_keepout: false
+    placement_keepout: false
   cad_frame_17:
     x:
     - -0.563163
@@ -305,9 +305,9 @@ obstakels:
     z:
     - 1.610678
     - 1.649678
-    bron: cad
+    source: cad
     pointcloud: false
-    plaatsing_keepout: false
+    placement_keepout: false
   cad_frame_18:
     x:
     - -0.560319
@@ -318,9 +318,9 @@ obstakels:
     z:
     - 1.609477
     - 1.649477
-    bron: cad
+    source: cad
     pointcloud: false
-    plaatsing_keepout: false
+    placement_keepout: false
   cad_frame_19:
     x:
     - -0.560319
@@ -331,10 +331,10 @@ obstakels:
     z:
     - 1.610019
     - 1.650019
-    bron: cad
+    source: cad
     pointcloud: false
-    plaatsing_keepout: false
-  cad_basisplaat_01:
+    placement_keepout: false
+  cad_base_plate_01:
     x:
     - -0.1
     - 0.1
@@ -344,10 +344,10 @@ obstakels:
     z:
     - 0.75
     - 0.77
-    bron: cad
+    source: cad
     pointcloud: true
-    plaatsing_keepout: true
-  cad_basisplaat_02:
+    placement_keepout: true
+  cad_base_plate_02:
     x:
     - -0.08625
     - -0.06375
@@ -357,10 +357,10 @@ obstakels:
     z:
     - 0.77
     - 0.79
-    bron: cad
+    source: cad
     pointcloud: true
-    plaatsing_keepout: true
-  cad_basisplaat_03:
+    placement_keepout: true
+  cad_base_plate_03:
     x:
     - -0.03625
     - -0.01375
@@ -370,10 +370,10 @@ obstakels:
     z:
     - 0.77
     - 0.79
-    bron: cad
+    source: cad
     pointcloud: true
-    plaatsing_keepout: true
-  cad_basisplaat_04:
+    placement_keepout: true
+  cad_base_plate_04:
     x:
     - 0.01375
     - 0.03625
@@ -383,10 +383,10 @@ obstakels:
     z:
     - 0.77
     - 0.79
-    bron: cad
+    source: cad
     pointcloud: true
-    plaatsing_keepout: true
-  cad_basisplaat_05:
+    placement_keepout: true
+  cad_base_plate_05:
     x:
     - 0.06375
     - 0.08625
@@ -396,9 +396,9 @@ obstakels:
     z:
     - 0.77
     - 0.79
-    bron: cad
+    source: cad
     pointcloud: true
-    plaatsing_keepout: true
+    placement_keepout: true
   cad_camera_stayout_01:
     x:
     - -0.559887
@@ -409,9 +409,9 @@ obstakels:
     z:
     - 1.52938
     - 1.60938
-    bron: cad
+    source: cad
     pointcloud: false
-    plaatsing_keepout: false
+    placement_keepout: false
   cad_bracket_01:
     x:
     - -0.559887
@@ -422,9 +422,9 @@ obstakels:
     z:
     - 0.75
     - 0.8
-    bron: cad
+    source: cad
     pointcloud: true
-    plaatsing_keepout: true
+    placement_keepout: true
   cad_bracket_02:
     x:
     - 0.459887
@@ -435,6 +435,6 @@ obstakels:
     z:
     - 0.75
     - 0.8
-    bron: cad
+    source: cad
     pointcloud: true
-    plaatsing_keepout: true
+    placement_keepout: true
