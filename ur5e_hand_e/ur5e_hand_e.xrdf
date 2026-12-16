@@ -3,7 +3,7 @@
 format: xrdf
 format_version: 2.0
 
-# Thuishouding v3 (besluit Mark 28-09-2026, avond): [90, -90, 125, -125, -90, 0]
+# Thuishouding v3 (besluit 28-09-2026, avond): [90, -90, 125, -125, -90, 0]
 # graden. Bovenarm verticaal, onderarm teruggevouwen, grijper recht omlaag
 # boven de parkeerplek van cel v21, buiten het beeld van de camera's
 # (scripts/thuishouding_controle.py). Vervangt [90, -70, 125, -55, -90, 0] van
@@ -152,7 +152,7 @@ geometry:
           radius: 0.016
         - center: [-0.022, 0.0, 0.158]
           radius: 0.016
-        # kabelconnector van de Hand-E (toegevoegd 2026-09-28, besluit Mark):
+        # kabelconnector van de Hand-E (toegevoegd 2026-09-28):
         # staafje van x = -0,045 tot -0,096 in tool0 (= wrist_3_link), doorsnede
         # ~25 x 16 mm op z 0,005-0,021; gemeten op assets/cel/hand_e.glb, drie
         # bollen dekken hem helemaal (test_xrdf). Alleen voor v3; v1/v2 houden
@@ -163,7 +163,7 @@ geometry:
           radius: 0.015
         - center: [-0.084, -0.002, 0.013]
           radius: 0.015
-        # behuizing van de Hand-E (toegevoegd 2026-09-28, besluit Mark): de
+        # behuizing van de Hand-E (toegevoegd 2026-09-28): de
         # behuizing staat in tool0 (= wrist_3_link) niet op de as maar op
         # x -0,045..0,030, y -0,040..0,048 (bult aan +y onderin), z 0..0,1185;
         # de bollen hierboven (op x = 0) lieten tot 11,3 mm vrij (p99 3,7 mm,

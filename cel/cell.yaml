@@ -22,7 +22,7 @@ worktop:
   y:
   - -0.4
   - 0.4
-  # Het gatenraster van het echte blad (tafel_met_gaten, Mark 12-10-2026):
+  # Het gatenraster van het echte blad (tafel_met_gaten, 12-10-2026):
   # 24 x 16 gaten, steek 50 mm, middens van x = -0,575 tot 0,575 en van
   # y = -0,375 tot 0,375 (celframe). Doorgang 16 mm, aan de bovenkant
   # verzonken tot 22 mm. In de botsingswereld blijft het blad een doos: elk
