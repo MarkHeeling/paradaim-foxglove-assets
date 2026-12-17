@@ -1,7 +1,7 @@
 # paradaim-foxglove-assets
 
 Robotmodel (UR5e + Robotiq Hand-E) en celmodel voor Foxglove. De mappen `ur5e_hand_e/` en `cel/` worden
-bij elke push naar `master` van `planner` automatisch bijgewerkt; wijzig ze hier niet met de hand.
+bij elke push naar `master` van `planner` automatisch bijgewerkt. Wijzig ze hier dus niet met de hand.
 
 **In Foxglove:** 3D-paneel → Custom layers → Add URDF → Source "URL":
 
@@ -25,14 +25,14 @@ ur5e_hand_e/
   *.xrdf                      botsbollen voor cuRobo
   ur_description/meshes/      meshes van de UR5e
 cel/
-  paradaim_cel.glb            het celmodel; ook zonder blad (paradaim_cel_zonder_blad.glb)
+  paradaim_cel.glb            het celmodel, ook zonder blad (paradaim_cel_zonder_blad.glb)
   blad_met_gaten.glb          het werkblad met het gatenraster
   hand_e*.glb                 Hand-E en de twee vingers
   cell.yaml                   het botsmodel van de cel (vormen en maten)
 ```
 
-Bron is `assets/ur5e_hand_e/` en `assets/cell/` in `planner`; de workflow `sync-foxglove-assets` daar
-spiegelt ze hierheen.
+De bron is `assets/ur5e_hand_e/` en `assets/cell/` in `planner`. De workflow `sync-foxglove-assets` daar
+kopieert ze naar deze repo.
 
 ## Referenties
 
